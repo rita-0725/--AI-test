@@ -1,0 +1,4 @@
+com\hr\service\ApplicationServiceTest.class
+com\hr\controller\AuthControllerTest.class
+com\hr\service\AuthServiceTest.class
+com\hr\controller\ApplicationControllerTest.class

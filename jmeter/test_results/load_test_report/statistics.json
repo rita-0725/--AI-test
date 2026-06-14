@@ -1,0 +1,50 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 110,
+    "errorCount" : 10,
+    "errorPct" : 9.090909,
+    "meanResTime" : 11.39090909090909,
+    "medianResTime" : 8.0,
+    "minResTime" : 3.0,
+    "maxResTime" : 116.0,
+    "pct1ResTime" : 12.900000000000006,
+    "pct2ResTime" : 33.89999999999998,
+    "pct3ResTime" : 113.03000000000002,
+    "throughput" : 11.714589989350374,
+    "receivedKBytesPerSec" : 9.596728567625133,
+    "sentKBytesPerSec" : 2.791055145101171
+  },
+  "用户登录" : {
+    "transaction" : "用户登录",
+    "sampleCount" : 10,
+    "errorCount" : 10,
+    "errorPct" : 100.0,
+    "meanResTime" : 13.0,
+    "medianResTime" : 4.0,
+    "minResTime" : 3.0,
+    "maxResTime" : 89.0,
+    "pct1ResTime" : 81.00000000000003,
+    "pct2ResTime" : 89.0,
+    "pct3ResTime" : 89.0,
+    "throughput" : 2.2925263640531863,
+    "receivedKBytesPerSec" : 1.2671581270059606,
+    "sentKBytesPerSec" : 0.5617137350985786
+  },
+  "职位搜索" : {
+    "transaction" : "职位搜索",
+    "sampleCount" : 100,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 11.229999999999999,
+    "medianResTime" : 8.0,
+    "minResTime" : 6.0,
+    "maxResTime" : 116.0,
+    "pct1ResTime" : 12.900000000000006,
+    "pct2ResTime" : 32.5499999999999,
+    "pct3ResTime" : 115.4099999999997,
+    "throughput" : 10.649627263045794,
+    "receivedKBytesPerSec" : 9.008087060702875,
+    "sentKBytesPerSec" : 2.530118477103301
+  }
+}
